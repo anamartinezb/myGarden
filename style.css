@@ -1,0 +1,88 @@
+body{
+  background-color: #000000;
+  margin: 0;
+  padding: 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.canvas{
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+}
+
+.valueDisplay{
+  position: relative;
+  color: #d8e698;
+  margin-left: 720px;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+
+.Slider{
+  -webkit-appearance: none;
+  appearance: none;
+  position: relative;
+  margin-top: 5px;
+  margin-left: 720px;
+  margin-bottom: 20px;
+  background: none;
+  height: 16px;
+  width: 200px;
+  border-radius: 8px;
+  border: 2px solid #d8e698;
+  outline: none;
+}
+
+.Slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 6px;
+  background: #d8e698;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 2px #316745;
+}
+
+.Slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 6px;
+  background: #d8e698;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 2px #316745;
+}
+
+.Slider::-ms-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 6px;
+  background: #d8e698;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 2px #316745;
+}
+
+.Slider:focus {
+  outline: none;
+  box-shadow: 0 0 4px #d8e698;
+}
+
+.Slider::-ms-fill-lower {
+  background: none;
+}
+
+.Slider::-ms-fill-upper {
+  background: none;
+}
+
+/* Hide the outline for Firefox */
+.Slider::-moz-focus-outer {
+  border: 0;
+}
